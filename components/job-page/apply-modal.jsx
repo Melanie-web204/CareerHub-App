@@ -51,11 +51,11 @@ export default function ApplyModal({ jobTitle }) {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button className="bg-[#1E90FF]/20 border border-[#1E90FF]/40 text-[#1E90FF] backdrop-blur-md hover:bg-[#1E90FF]/30 font-bold py-2 px-6 rounded-full transition-colors duration-200 shadow-lg hover:shadow-blue-500/50">
+        <Button className="bg-[#1E90FF]/20 border border-[#1E90FF]/40 font-bold py-2 px-6 rounded-full transition-colors duration-200 shadow-lg">
           Apply Now
         </Button>
       </DialogTrigger>
-      <DialogContent className="sm:max-w-3xl bg-black/70 border border-blue-400/20 backdrop-blur-xl p-5 rounded-lg shadow-md text-white">
+      <DialogContent className="sm:max-w-3xl bg-black/70 border border-gray-400/20 backdrop-blur-xl p-5 rounded-lg shadow-md text-white">
         <DialogHeader>
           <DialogTitle>Apply for {jobTitle}</DialogTitle>
           <DialogDescription className="text-gray-400">
@@ -123,7 +123,7 @@ export default function ApplyModal({ jobTitle }) {
               name="coverLetter"
               value={formData.coverLetter}
               onChange={handleChange}
-              className="col-span-3 bg-white/10 text-white border-gray-600 focus:ring-blue-500 min-h-[200px]"
+              className="col-span-3 bg-white/10 text-white border-gray-600 min-h-[200px]"
               placeholder="Tell us about yourself and why you're a good fit for this role."
               required
             />
@@ -150,9 +150,9 @@ export default function ApplyModal({ jobTitle }) {
           <DialogFooter className="mt-4">
             <button
               type="submit"
-              className="w-full px-8 py-3 rounded-xl bg-[#1E90FF]/20 border border-[#8e18ee]/30
-              text-[#781eff] font-semibold backdrop-blur-md
-              hover:bg-[#1E90FF]/30
+              className="w-full px-8 py-3 rounded-xl bg-purple-600 border border-[#8e18ee]/30
+              text-white font-semibold 
+             
               transition-colors duration-200 ease-in-out
               focus:outline-none"
             >

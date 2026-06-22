@@ -50,10 +50,10 @@ export default function JobDetailsPage({ params }) {
             </div>
           </div>
 
-          <p className="text-md text-gray-900 mb-4">
+          <p className="text-md text-black mb-4">
             {job.location} | {job.jobType} | {job.pay}
           </p>
-          <p className="text-gray-700 text-lg mb-6">{job.shortDesc}</p>
+          <p className="text-black text-lg mb-6">{job.shortDesc}</p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {job.longDesc &&
@@ -62,7 +62,7 @@ export default function JobDetailsPage({ params }) {
                   key={section}
                   className="bg-purple-400 border border-[#1E90FF]/40 p-6 rounded-lg"
                 >
-                  <h2 className="text-xl font-bold text-gray-800 mb-4 capitalize">{section}</h2>
+                  <h2 className="text-xl font-bold text-black mb-4 capitalize">{section}</h2>
                   <ul className="list-disc list-inside space-y-2 text-white">
                     {items.map((item, index) => (
                       <li key={index}>{item}</li>

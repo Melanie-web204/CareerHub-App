@@ -21,7 +21,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" data-scribe-recorder-ready="true">
       <body
         className={`${inter.className}  ${robotoSlab.className} antialiased min-h-screen flex flex-col`}>
         <Navbar />
